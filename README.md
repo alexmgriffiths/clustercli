@@ -22,7 +22,7 @@ A CLI tool for managing AWS ECS tasks without leaving the terminal.
 ### Option 1: Install from Source (requires Go 1.21+)
 
 ```bash
-go install github.com/alexmgriffiths/clustercli/cmd/bin@latest
+go install github.com/alexmgriffiths/clustercli/cmd/clustercli@latest
 clustercli
 ```
 
@@ -31,7 +31,7 @@ clustercli
 ```bash
 git clone https://github.com/alexmgriffiths/clustercli.git
 cd clustercli
-go build -o clustercli ./cmd/bin/main.go
+go build -o clustercli ./cmd/clustercli
 ./clustercli
 ```
 
@@ -40,7 +40,7 @@ go build -o clustercli ./cmd/bin/main.go
 ```bash
 git clone https://github.com/alexmgriffiths/clustercli.git
 cd clustercli
-go run ./cmd/bin/main.go
+go run ./cmd/clustercli
 ```
 
 ## Setup
